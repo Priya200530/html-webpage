@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Frosty Delight Ice Cream Parlour</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb);
+            min-height: 100vh;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        header {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            color: #ff4d6d;
+            font-size: 26px;
+        }
+
+        nav a {
+            text-decoration: none;
+            margin-left: 25px;
+            color: #555;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff4d6d;
+        }
+
+        /* Floating Ice Creams */
+        .icecream {
+            position: absolute;
+            font-size: 40px;
+            animation: float 8s infinite linear;
+            opacity: 0.7;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(100vh) rotate(0deg); }
+            100% { transform: translateY(-100vh) rotate(360deg); }
+        }
+
+        /* Sections */
+        section {
+            padding: 80px 10%;
+            text-align: center;
+        }
+
+        /* Home */
+        .home {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+
+        .home h2 {
+            font-size: 48px;
+            color: #ff2f68;
+        }
+
+        .home p {
+            margin-top: 20px;
+            font-size: 18px;
+            max-width: 700px;
+        }
+
+        .home button {
+            margin-top: 30px;
+            padding: 15px 40px;
+            background: #ff4d6d;
+            border: none;
+            border-radius: 30px;
+            color: white;
+            font-size: 18px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .home button:hover {
+            background: #ff2f68;
+            transform: scale(1.05);
+        }
+
+        /* Menu */
+        .menu {
+            background: rgba(255,255,255,0.8);
+            border-radius: 20px;
+            padding: 60px;
+        }
+
+        .menu h2 {
+            color: #ff4d6d;
+            margin-bottom: 40px;
+        }
+
+        .menu-items {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+        }
+
+        .item {
+            background: #fff;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .item:hover {
+            transform: translateY(-10px);
+        }
+
+        .item h3 {
+            color: #ff4d6d;
+        }
+
+        /* About */
+        .about h2 {
+            color: #ff4d6d;
+            margin-bottom: 25px;
+        }
+
+        .about p {
+            max-width: 900px;
+            margin: auto;
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        /* Contact */
+        .contact {
+            background: rgba(255,255,255,0.85);
+            border-radius: 20px;
+        }
+
+        .contact h2 {
+            color: #ff4d6d;
+            margin-bottom: 30px;
+        }
+
+        .contact p {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(255,255,255,0.9);
+            margin-top: 40px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Floating Ice Cream Emojis -->
+<span class="icecream" style="left:10%; animation-delay:0s;">🍨</span>
+<span class="icecream" style="left:30%; animation-delay:2s;">🍦</span>
+<span class="icecream" style="left:50%; animation-delay:4s;">🍧</span>
+<span class="icecream" style="left:70%; animation-delay:1s;">🍨</span>
+<span class="icecream" style="left:90%; animation-delay:3s;">🍦</span>
+
+<header>
+    <h1>🍨 Frosty Delight</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home" class="home">
+    <h2>Happiness Served Cold 🍦</h2>
+    <p>
+        Welcome to Frosty Delight Ice Cream Parlour — where every scoop is crafted with love,
+        premium ingredients, and irresistible flavours.
+    </p>
+    <button>Explore Our Flavours</button>
+</section>
+
+<section id="menu" class="menu">
+    <h2>Our Popular Flavours</h2>
+    <div class="menu-items">
+        <div class="item"><h3>Vanilla Dream</h3><p>Classic creamy vanilla</p></div>
+        <div class="item"><h3>Chocolate Bliss</h3><p>Rich & indulgent cocoa</p></div>
+        <div class="item"><h3>Strawberry Swirl</h3><p>Fresh fruity delight</p></div>
+        <div class="item"><h3>Mango Magic</h3><p>Seasonal tropical joy</p></div>
+        <div class="item"><h3>Butterscotch Crunch</h3><p>Crunchy caramel fun</p></div>
+        <div class="item"><h3>Cookies & Cream</h3><p>Kids’ favourite classic</p></div>
+    </div>
+</section>
+
+<section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+        Frosty Delight was founded with a passion for spreading smiles through ice creams.
+        From classic flavours to innovative creations, we ensure quality, hygiene,
+        and unforgettable taste in every bite.
+    </p>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Address: Main Road, Your City</p>
+    <p>📞 Phone: +91 98765 43210</p>
+    <p>📧 Email: frostdelight@email.com</p>
+</section>
+
+<footer>
+    © 2026 Frosty Delight Ice Cream Parlour | Designed with ❤️
+</footer>
+
+</body>
+</html>
